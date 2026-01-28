@@ -1,0 +1,20 @@
+# Ignore config with secrets
+config.yaml
+
+# Logs
+logs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual env
+venv/
+.env
+
+# Database dumps
+db/*.db
+
+# OS files
+.DS_Store
+Thumbs.db

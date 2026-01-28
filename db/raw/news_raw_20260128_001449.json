@@ -1,0 +1,812 @@
+{
+  "status": "ok",
+  "totalResults": 35219,
+  "articles": [
+    {
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "author": "Matt Burgess",
+      "title": "Deepfake \u2018Nudify\u2019 Technology Is Getting Darker\u2014and More Dangerous",
+      "description": "Sexual deepfakes continue to get more sophisticated, capable, easy to access, and perilous for millions of women who are abused with the technology.",
+      "url": "https://www.wired.com/story/deepfake-nudify-technology-is-getting-darker-and-more-dangerous/",
+      "urlToImage": "https://media.wired.com/photos/6967ccfc2d7bb65af6a6a25b/191:100/w_1280,c_limit/sec-deepfake-grok-137144127.jpg",
+      "publishedAt": "2026-01-26T11:30:00Z",
+      "content": "Open the website of one explicit deepfake generator and youll be presented with a menu of horrors. With just a couple of clicks, it offers you the ability to convert a single photo into an eight-seco\u2026 [+3905 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Jay Peters",
+      "title": "Samsung and Intel\u2019s OLED tech makes HDR easier on laptop battery life",
+      "description": "Samsung Display and Intel have teamed up on laptop technology called SmartPower HDR that they claim can minimize power usage while you're watching HDR content on an OLED screen. Intel showed off this technology last year, but Samsung Display is sharing detail\u2026",
+      "url": "https://www.theverge.com/news/857229/samsung-display-intel-oled-smartpower-hdr",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/ibld4nq4jb_20260106184208.jpg?quality=90&strip=all&crop=0%2C6.7799290206964%2C100%2C86.440141958607&w=1200",
+      "publishedAt": "2026-01-07T01:06:12Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nThe new SmartPower HDR tech adjusts the voltage to keep laptop displays from draining your battery unnecessarily.\r\nThe new SmartPower HDR tech adjusts the voltag\u2026 [+2628 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gizmodo.com"
+      },
+      "author": "AJ Dellinger",
+      "title": "Will 2026 Be the Year That the AI Industry Stops Crowing About \u2018AGI\u2019?",
+      "description": "Surely it's not because AGI is simply unachievable with the current technology.",
+      "url": "https://gizmodo.com/will-2026-be-the-year-that-the-ai-industry-stops-crowing-about-agi-2000707012",
+      "urlToImage": "https://gizmodo.com/app/uploads/2025/09/sam_altman_open_AI-1200x675.jpg",
+      "publishedAt": "2026-01-07T21:25:18Z",
+      "content": "Up until now, the stated end goal for companies developing artificial intelligence (AI) products has almost universally been to achieve artificial general intelligence (AGI)an ill-defined ambition th\u2026 [+2904 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gizmodo.com"
+      },
+      "author": "Matt Novak",
+      "title": "Grok\u2019s Sexual Deepfakes Will Become Illegal in the UK This Week",
+      "description": "\"The content which has circulated on X is vile,\" the UK technology secretary Liz Kendall said Monday.",
+      "url": "https://gizmodo.com/groks-sexual-deepfakes-will-become-illegal-in-the-uk-this-week-2000709212",
+      "urlToImage": "https://gizmodo.com/app/uploads/2026/01/grok_interface_phone-1200x675.jpg",
+      "publishedAt": "2026-01-12T21:55:54Z",
+      "content": "The UK government will begin enforcing a law that prohibits the non-consensual creation of sexual pictures and videos, according to technology secretary Liz Kendall. The announcement comes after UK r\u2026 [+5312 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gizmodo.com"
+      },
+      "author": "Isaiah Colbert",
+      "title": "The Vision of 2026 in \u2018Metropolis\u2019 Is Spot On",
+      "description": "The 1927 silent classic got a few technology predictions wrong but was scarily on the mark about workers' rights and out-of-touch industry oligarchs.",
+      "url": "https://gizmodo.com/the-vision-of-2026-in-metropolis-is-spot-on-2000706759",
+      "urlToImage": "https://gizmodo.com/app/uploads/2026/01/Metropolis-io9-2025-retro-review-1200x675.jpg",
+      "publishedAt": "2026-01-07T20:00:27Z",
+      "content": "Metropolis, directed by Fritz Lang, is lauded as a must-watch for film school students as well as a classic aspiring filmmakers should experience before honing their craft, and rightfully so. Based o\u2026 [+9689 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BBC News"
+      },
+      "author": null,
+      "title": "Massive overhaul of England and Wales policing announced",
+      "description": "The home secretary told Parliament she wants to make better use of technology - such as live facial recognition and AI.",
+      "url": "https://www.bbc.com/news/articles/cp37lryxq4eo",
+      "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/63db/live/047fc7b0-fad0-11f0-a422-4ba8a094a8fa.png",
+      "publishedAt": "2026-01-26T17:08:14Z",
+      "content": "Daniel Sandford and Thomas MackintoshUK correspondent\r\nThe home secretary has announced a blueprint for reforming what she called the \"broken\" policing model in England and Wales.\r\nShabana Mahmood co\u2026 [+4098 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "John.Higgins",
+      "title": "TCL challenges RGB LED at CES with its X11L SQD-Mini LED TV",
+      "description": "CES is poised to be the story of RGB LED, with almost every major TV manufacturer set to show off their latest models using the technology. But TCL is hoping to change that narrative, or even overtake it, with its own story - that of the X11L SQD-Mini LED TV.\u2026",
+      "url": "https://www.theverge.com/tech/853589/tcl-x11l-sqd-mini-led-tv-ces-2026",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/tcl-x11l-sqd-mini-led-tv-lifestyle.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "publishedAt": "2026-01-05T13:35:57Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nThe X11L is one of the brightest and most colorful TVs of CES.\r\nThe X11L is one of the brightest and most colorful TVs of CES.\r\nby\r\nJohn HigginsClose\r\nJohn Higgi\u2026 [+4271 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Barbara Krasnoff",
+      "title": "Emerson\u2019s SmartVoice devices follow verbal instructions without Wi-Fi or a hub",
+      "description": "A new line of small appliances and devices from IAI Smart, billed as Emerson Smart products, are now available that will let you operate fans, heaters, smart plugs, and air fryers with your voice - with no apps, Wi-Fi, or smart home connection at all. Using t\u2026",
+      "url": "https://www.theverge.com/tech/850919/smart-appliance-emerson-smartvoice-ces",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/Screenshot-2025-12-29-at-4.31.07%E2%80%AFPM.png?quality=90&strip=all&crop=0,23.868240430688,100,52.263519138623",
+      "publishedAt": "2026-01-02T19:02:05Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nThe first SmartVoice appliances include tower fans, heaters, electric plugs, and air fryers.\r\nThe first SmartVoice appliances include tower fans, heaters, electr\u2026 [+3086 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "John.Higgins",
+      "title": "The gap between premium and budget\u00a0TV\u00a0brands is quickly closing",
+      "description": "For all the time that I've been covering technology, there's been a hierarchy when it comes to TV brands. The big three - Sony, Samsung, and LG - have been on top for a while. Pioneer and Panasonic were up there with plasma TVs, and Panasonic is getting back \u2026",
+      "url": "https://www.theverge.com/tech/857325/the-gap-between-premium-and-budget-tv-brands-is-quickly-closing",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/tcl-x11l-tv-preview.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "publishedAt": "2026-01-08T08:58:40Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nThe gap between premium and budget\u00a0TV\u00a0brands is quickly closing\r\nAs the gap in performance shrinks, and theres less to separate the best from the rest, how will \u2026 [+5363 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "John.Higgins",
+      "title": "This company could help bring Auracast to an iPhone near you",
+      "description": "One of the issues holding Auracast back from wider mainstream use is some companies' lack of support for the Bluetooth technology - Apple being a prime example. With iOS having 58 percent of the market share in North America and nearly 28 percent worldwide, a\u2026",
+      "url": "https://www.theverge.com/tech/860010/atitan-bluetooth-auracast-transceiver-ces-2026",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/atitan-auracast-transceiver-ces.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "publishedAt": "2026-01-09T22:56:41Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nWith Apple staying quiet on the Bluetooth feature, this solution adds the functionality to the iPhone.\r\nWith Apple staying quiet on the Bluetooth feature, this s\u2026 [+3958 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Victoria Song",
+      "title": "Xreal sues Viture over AR glasses patent",
+      "description": "You know a gadget category is starting to go mainstream when patent lawsuits start cropping up. Today, Xreal filed a lawsuit in the US against Viture, alleging the firm is infringing on a patent for its AR glasses technology. According to Xreal's press releas\u2026",
+      "url": "https://www.theverge.com/gadgets/862542/xreal-viture-smart-glasses-patent-suits",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258212_Xreal_1S_AKrales_0159.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "publishedAt": "2026-01-15T15:52:55Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nAn increase in smart glasses patents signals the space is entering the mainstream.\r\nAn increase in smart glasses patents signals the space is entering the mainst\u2026 [+4345 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "David Pierce",
+      "title": "How Lego\u2019s Smart Brick works",
+      "description": "The most interesting story at this year's CES was just a little tiny bundle of technology. One way to look at Lego's new Smart Brick is as something like a Raspberry Pi, an endlessly remixable gizmo with infinite hacking potential - it can be anything, in the\u2026",
+      "url": "https://www.theverge.com/podcast/861148/lego-smart-brick-claude-code-vergecast",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/VRG_VST_011326_Site.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "publishedAt": "2026-01-13T14:06:13Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nOn The Vergecast: The computers in our toys, the AI future of productivity, and your very old e-readers.\r\nOn The Vergecast: The computers in our toys, the AI fut\u2026 [+3116 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "John.Higgins",
+      "title": "JBL expands open-ear lineup with new buds coming to the US in March",
+      "description": "JBL has announced wide availability of three new open-style earbuds in early 2026. The JBL Sense Pro and Sense Lite join the original Sense, which came out in 2024. The new Sense Pro and Lite use JBL's OpenSound technology, support Dual Connect and Fast Pair,\u2026",
+      "url": "https://www.theverge.com/tech/852021/jbl-open-ear-earbuds-ces-2026",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/jbl-clip-earbuds-lifestyle.png?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+      "publishedAt": "2026-01-03T00:53:22Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nThree open-design earbuds announced in August get US release and pricing details.\r\nThree open-design earbuds announced in August get US release and pricing detai\u2026 [+3778 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Andrew Liszewski",
+      "title": "NBC Sports\u2019 new real-time player tracking lets viewers focus on their favorite athletes",
+      "description": "NBC Sports introduced a new AI-powered player tracking system that will let viewers on mobile devices zoom in and focus on their favorite athletes. It's the first time the viztrick AiDi technology, which was developed by Japan's Nippon Television Network, wil\u2026",
+      "url": "https://www.theverge.com/tech/861715/nbc-sports-nippon-television-ai-viztrick-aidi-player-tracking-mobile-viewing",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/tracking.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "publishedAt": "2026-01-14T14:45:05Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nThe technology was developed in Japan and will be used by NBC Sports during live event coverage starting this year.\r\nThe technology was developed in Japan and wi\u2026 [+2683 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Nilay Patel",
+      "title": "Experian\u2019s tech chief defends credit scores: \u2018We\u2019re not Palantir\u2019",
+      "description": "Today, I\u2019m talking with Alex Lintner, who is the CEO of technology and software solutions at Experian, the credit reporting company. Experian is one of those multinationals that\u2019s so big and convoluted that it has multiple CEOs all over the world, so Alex and\u2026",
+      "url": "https://www.theverge.com/podcast/866751/experian-ceo-alex-lintner-credit-scores-ai-privacy-interview",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/DCD-Experian-Alex-Lintner.png?quality=90&strip=all&crop=0%2C10.711631919237%2C100%2C78.576736161526&w=1200",
+      "publishedAt": "2026-01-26T14:17:53Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nAlex Lintner, head of tech for the global credit reporting company, on AI, privacy, and what data brokerages really do.\r\nby\r\nNilay PatelClose\r\nPosts from this au\u2026 [+62520 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Allison Johnson",
+      "title": "\u2018Max Ink Mode\u2019 is back on TCL\u2019s NXTPaper 70 Pro",
+      "description": "TCL is unveiling a new generation of smartphones with its NXTPaper screen technology, headlined by the 70 Pro. Its key feature is the e-Ink-like, matte finish display wrapped up in a midrange device with upgrades like full dust and water resistance. And of co\u2026",
+      "url": "https://www.theverge.com/tech/854132/tcl-nxtpaper-70-pro-max-ink-mode-note-a1-tablet",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/DSC01996_processed.jpg?quality=90&strip=all&crop=0%2C10.723165084465%2C100%2C78.55366983107&w=1200",
+      "publishedAt": "2026-01-05T10:36:17Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nPlus, the new Note A1 tablet with a paperlike screen is coming to the US, too.\r\nPlus, the new Note A1 tablet with a paperlike screen is coming to the US, too.\r\nb\u2026 [+3366 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Emma Roth",
+      "title": "The US claims it just strongarmed Taiwan into spending $250 billion on American chip manufacturing",
+      "description": "The US just lowered Taiwan's tariffs in exchange for a massive domestic chipmaking promise, the Commerce Department announced on Thursday. Under the deal, tariffs on goods from Taiwan will decrease from 20 to 15 percent, while Taiwanese technology companies w\u2026",
+      "url": "https://www.theverge.com/news/862938/us-taiwan-chipmaking-deal-250-billion-investment-tsmc",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/gettyimages-2254307754.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "publishedAt": "2026-01-15T21:12:18Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nTaiwanese technology companies will invest billions into the US in exchange for a lower 15 percent tariff rate.\r\nTaiwanese technology companies will invest billi\u2026 [+3138 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gizmodo.com"
+      },
+      "author": "Partner Content With Timekettle",
+      "title": "Timekettle Reveals a Major Upgrade to Its Real-Time, In-Ear AI Translation Technology at CES 2026",
+      "description": "The Babel fish real-time translator is becoming a reality.",
+      "url": "https://gizmodo.com/timekettles-real-time-in-ear-ai-translation-tech-just-got-a-massive-upgrade-2000705424",
+      "urlToImage": "https://gizmodo.com/app/uploads/2026/01/00-hero-1200x675.jpg",
+      "publishedAt": "2026-01-06T12:00:46Z",
+      "content": "When Douglas Adams\u2019 The Hitchhiker\u2019s Guide to the Galaxy was published in 1985, the idea of a Babel fish sitting in your ear and providing real time language translations seemed like a far-off scienc\u2026 [+5467 chars]"
+    },
+    {
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "author": "Nick Srnicek",
+      "title": "How AI Companies Got Caught Up in US Military Efforts",
+      "description": "Two years ago, companies like Meta and OpenAI were united against military use of their tools. Now all of that has changed.",
+      "url": "https://www.wired.com/story/book-excerpt-silicon-empires-nick-srnicek/",
+      "urlToImage": "https://media.wired.com/photos/69614ce6de24535c06b95baa/191:100/w_1280,c_limit/Book-Excerpt-How-AI-Companies-Got-Involved-in-US-Military-Efforts-Politics-2220173893.jpg",
+      "publishedAt": "2026-01-14T12:00:00Z",
+      "content": "At the start of 2024, Anthropic, Google, Meta, and OpenAI were united against military use of their AI tools. But over the next 12 months, something changed.\r\nIn January, OpenAI quietly rescinded its\u2026 [+4960 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "MacRumors"
+      },
+      "author": "Juli Clover",
+      "title": "Apple Releases Safari Technology Preview 235 With Bug Fixes and Performance Improvements",
+      "description": "Apple today released a new update for Safari Technology Preview, the experimental browser that was first introduced in March 2016. Apple designed \u200cSafari Technology Preview\u200c to allow users to test features that are planned for future release versions of the S\u2026",
+      "url": "https://www.macrumors.com/2026/01/14/apple-releases-safari-technology-preview-235/",
+      "urlToImage": "https://images.macrumors.com/t/gSfA9gdPJTtAYv_7hjK9YByevcM=/2500x/article-new/2024/07/Safari-Technology-Preview-Updated-Feature-1.jpg",
+      "publishedAt": "2026-01-14T23:24:50Z",
+      "content": "Apple today released a new update for Safari Technology Preview, the experimental browser that was first introduced in March 2016. Apple designed \u200cSafari Technology Preview\u200c to allow users to test fe\u2026 [+1043 chars]"
+    },
+    {
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "author": "Joel Khalili",
+      "title": "The Race to Build the DeepSeek of Europe Is On",
+      "description": "As Europe\u2019s longstanding alliance with the US falters, its push to become a self-sufficient AI superpower has become more urgent.",
+      "url": "https://www.wired.com/story/europe-race-us-deepseek-sovereign-ai/",
+      "urlToImage": "https://media.wired.com/photos/696af5f8760211e43e025ef8/191:100/w_1280,c_limit/DeepSeek-Europe-Race-Business-2196250439.jpg",
+      "publishedAt": "2026-01-19T07:00:00Z",
+      "content": "Against that backdrop, Europes reliance on American-made AI begins to look more and more like a liability. In a worst case scenario, though experts consider the possibility remote, the US could choos\u2026 [+3464 chars]"
+    },
+    {
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "author": "Emily Mullin",
+      "title": "OpenAI Invests in Sam Altman\u2019s New Brain Tech Startup Merge Labs",
+      "description": "Merge Labs has emerged from stealth with $252 million in funding from OpenAI and others. It aims to use ultrasound to read from and write to the brain.",
+      "url": "https://www.wired.com/story/openai-invests-in-sam-altmans-new-brain-tech-startup-merge-labs/",
+      "urlToImage": "https://media.wired.com/photos/69690ee78f59220ea2e720b9/191:100/w_1280,c_limit/sci-openai-2220468498.jpg",
+      "publishedAt": "2026-01-15T18:24:51Z",
+      "content": "On Thursday, OpenAI announced its investment in neurotech startup Merge Labs, cofounded by its CEO, billionaire Sam Altman. OpenAI will collaborate with the new venture to develop technology to link \u2026 [+3426 chars]"
+    },
+    {
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "author": "Andrew Couts",
+      "title": "The New Surveillance State Is You",
+      "description": "Privacy may be dead, but civilians are turning conventional wisdom on its head by surveilling the cops as much as the cops surveil them.",
+      "url": "https://www.wired.com/story/expired-tired-wired-surveillance-state/",
+      "urlToImage": "https://media.wired.com/photos/6924481601b661968dc7c2d2/191:100/w_1280,c_limit/122225-ETW-The-New-Surveillance-State-Is-You.jpg",
+      "publishedAt": "2025-12-29T11:00:00Z",
+      "content": "Privacy isnt dead. Just ask Kristi Noem.\r\nThe Department of Homeland Security secretary has spent 2025 trying to convince the American public that identifying roving bands of masked federal agents is\u2026 [+2618 chars]"
+    },
+    {
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "author": "David Gilbert",
+      "title": "Disinformation Floods Social Media After Nicol\u00e1s Maduro's Capture",
+      "description": "From seemingly AI-generated videos to the recirculation of old footage, TikTok, Instagram, and X did little to stop the onslaught of misleading posts in the wake of the US invasion of Venezuela.",
+      "url": "https://www.wired.com/story/disinformation-floods-social-media-after-nicolas-maduros-capture/",
+      "urlToImage": "https://media.wired.com/photos/6959584e26a8e686c22b0266/191:100/w_1280,c_limit/2253891261",
+      "publishedAt": "2026-01-03T18:14:47Z",
+      "content": "Within minutes of Donald Trump announcing in the early hours of Saturday morning that US troops had captured Venezuelan president Nicol\u00e1s Maduro and his wife, Cilia Flores, disinformation about the o\u2026 [+2396 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Android Central"
+      },
+      "author": "nandika.iyerravi@futurenet.com (Nandika Ravi) , Nandika Ravi",
+      "title": "Meet the Razr Fold: Motorola's contender against Samsung's foldable lineup",
+      "description": "Motorola's new Razr Fold is redefining foldable technology with its striking 8.1-inch 2K display and sophisticated 50MP camera system.",
+      "url": "https://www.androidcentral.com/phones/motorola/meet-the-razr-fold-ces-launch",
+      "urlToImage": "https://cdn.mos.cms.futurecdn.net/C95EgMznpMpJ4NkSe62GhK-1778-80.jpg",
+      "publishedAt": "2026-01-07T01:00:00Z",
+      "content": "<ul><li>Motorola unveils the Razr Fold, featuring a spacious 8.1-inch 2K LTPO display for multitasking.</li><li>Advanced triple rear camera system includes 50MP Sony LYTIA sensor for enhanced photogr\u2026 [+2870 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "CNET"
+      },
+      "author": "Lori Grunin",
+      "title": "We've Found the Coolest, Most Futuristic Tech at CES 2026. And It's Only Day 1",
+      "description": "We've just begun trawling for our favorite cutting-edge technology. But we've already found some some neat stuff.",
+      "url": "https://www.cnet.com/tech/the-coolest-tech-at-ces-2026-and-its-only-day-1-ces-2026/",
+      "urlToImage": "https://www.cnet.com/a/img/resize/86daab12b84d0d1833e3fd6a40fa27e73b946421/hub/2026/01/05/46245b19-52ce-42e4-a11b-ed6d58400782/screenshot-2026-01-05-at-5-12-52pm.png?auto=webp&fit=crop&height=675&width=1200",
+      "publishedAt": "2026-01-05T22:02:00Z",
+      "content": "Solid state batteries use a solid material to pass ions between the nodes of a battery, compared to the liquid electrolyte used by, say, alkaline and lithium batteries. The solid chemistry allows the\u2026 [+554 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Harvard Business Review"
+      },
+      "author": "Jianjun Zhang, Bin Li",
+      "title": "One Company Used Tech as a Tool. Another Gave It a Role. Which Did Better?",
+      "description": "New research compares the outcomes of two similar firms with very different perspectives on technology.",
+      "url": "https://hbr.org/2026/01/one-company-used-tech-as-a-tool-another-gave-it-a-role-which-did-better",
+      "urlToImage": "https://hbr.org/resources/images/article_assets/2026/01/Jan26_15_181143046.jpg",
+      "publishedAt": "2026-01-15T14:00:00Z",
+      "content": "Traditionally, leaders and managers often treat technology as a tool or capability that can help get work done more efficiently, but doesnt drastically change the nature of that work. Email, for inst\u2026 [+360 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gizmodo.com"
+      },
+      "author": "AJ Dellinger",
+      "title": "Deepfake AI Pastors Are Stealing From Churchgoers: Report",
+      "description": "In the name of the Slop God.",
+      "url": "https://gizmodo.com/deepfake-ai-pastors-are-stealing-from-churchgoers-report-2000705615",
+      "urlToImage": "https://gizmodo.com/app/uploads/2023/06/bef5f3449b07c975f4672f23ed97b4b3.jpg",
+      "publishedAt": "2026-01-05T20:35:54Z",
+      "content": "What god you choose to believe (or not believe) in is a matter of faith. Unfortunately, reality is increasingly becoming a matter of faith for some, too. According to a new report from Wired, churchg\u2026 [+2531 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gizmodo.com"
+      },
+      "author": "Ece Yildirim",
+      "title": "British Police Used Microsoft Copilot for Faulty Report That Led to Ban on Soccer Team Fans",
+      "description": "Microsoft's AI assistant hallucinated a soccer match.",
+      "url": "https://gizmodo.com/british-police-used-microsoft-copilot-for-faulty-report-that-led-to-ban-on-soccer-team-fans-2000710201",
+      "urlToImage": "https://gizmodo.com/app/uploads/2026/01/shutterstock_1927683392-1200x675.jpg",
+      "publishedAt": "2026-01-14T16:45:03Z",
+      "content": "A police force in the United Kingdom has admitted to relying on Microsoft\u2019s AI assistant Copilot in the fabrication of a faulty intelligence report.\r\nLate last year, the Israeli soccer team Maccabi T\u2026 [+2664 chars]"
+    },
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Sin\u00e9ad Baker",
+      "title": "Israeli innovation is under threat as tech employees seek relocation abroad: report",
+      "description": "A report by the Israel Advanced Technology Industries warned that the trend could threaten Israel's \"innovation engine.\"",
+      "url": "https://www.businessinsider.com/israel-tech-staff-increasingly-seek-relocation-abroad-report-2025-12",
+      "urlToImage": "https://i.insider.com/69526b51832e0ef1ead6df70?width=1200&format=jpeg",
+      "publishedAt": "2025-12-29T13:33:17Z",
+      "content": "Tel Aviv skyline.Elisa Schu/picture alliance via Getty Images\r\n<ul><li>Staff at multinational tech firms in Israel are increasingly seeking to relocate abroad, a new report says.</li><li>The report f\u2026 [+2720 chars]"
+    },
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Lloyd Lee",
+      "title": "Elon Musk said automakers don't want to license Tesla FSD. We're starting to see why.",
+      "description": "Legacy automakers and Tesla rival Rivian have recently announced roadmaps to pursue autonomous driving technology in-house.",
+      "url": "https://www.businessinsider.com/elon-musk-tesla-fsd-licensing-adas-autonomy-legacy-automakers-2026-1",
+      "urlToImage": "https://i.insider.com/696b0c2ea645d11881878f2b?width=1200&format=jpeg",
+      "publishedAt": "2026-01-20T11:00:02Z",
+      "content": "Tesla CEO Elon Musk said it's \"crazy\" that automakers don't want to license Tesla FSD.Marc Piasecki/Getty Images\r\n<ul><li>Tesla CEO Elon Musk said he has offered to license Full Self-Driving to other\u2026 [+5036 chars]"
+    },
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Lakshmi Varanasi",
+      "title": "This former Meta engineer, who quickly rose through the corporate ranks, says you shouldn't 'aim for promotions'",
+      "description": "Rong Yan, now the chief technology officer at HeyGen, says it is better to focus on things you can control.",
+      "url": "https://www.businessinsider.com/heygen-cto-rong-yan-advice-promotions-2025-12",
+      "urlToImage": "https://i.insider.com/694c3a0404eda4732f2e1b08?width=1200&format=jpeg",
+      "publishedAt": "2025-12-29T10:12:01Z",
+      "content": "HeyGen CTO Rong Yan advises against focusing solely on promotions in tech careers.Illustration by Mateusz Slodkowski/SOPA Images/LightRocket via Getty Images\r\n<ul><li>HeyGen CTO Rong Yan says you sho\u2026 [+2002 chars]"
+    },
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Lakshmi Varanasi",
+      "title": "An OpenAI researcher turned venture capitalist says investors are 3 to 5 years behind the latest AI studies",
+      "description": "Jenny Xiao, who founded Leonis Capital in 2021, said AI needs more investors who understand frontier AI technology.",
+      "url": "https://www.businessinsider.com/ai-investment-hype-cycle-lag-research-leonis-capital-jenny-xiao-2026-1",
+      "urlToImage": "https://i.insider.com/69694b8b764ca5f34d2a88e0?width=1200&format=jpeg",
+      "publishedAt": "2026-01-16T22:21:01Z",
+      "content": "Exuberance for AI has led to fears of a bubble forming in the stock market in recent years.iStock; Rebecca Zisser/BI\r\n<ul><li>Jenny Xiao of Leonis Capital says there's a lag between AI research and i\u2026 [+2037 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Slashdot.org"
+      },
+      "author": "BeauHD",
+      "title": "New Filtration Technology Could Be Gamechanger In Removal of PFAS 'Forever Chemicals'",
+      "description": "Bruce66423 shares a report from the Guardian: New filtration technology developed by Rice University may absorb some Pfas \"forever chemicals\" at 100 times the rate than previously possible, which could dramatically improve pollution control and speed remediat\u2026",
+      "url": "https://science.slashdot.org/story/26/01/24/002216/new-filtration-technology-could-be-gamechanger-in-removal-of-pfas-forever-chemicals",
+      "urlToImage": "https://a.fsdn.com/sd/topics/science_64.png",
+      "publishedAt": "2026-01-24T03:30:00Z",
+      "content": "New filtration technology developed by Rice University may absorb some Pfas \"forever chemicals\" at 100 times the rate than previously possible, which could dramatically improve pollution control and \u2026 [+1930 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Reuters",
+      "title": "SiFive to adopt Nvidia technology for speedy links between chips",
+      "description": "SiFive, which makes blueprints for parts of complex chips, said on \u200bThursday it will become the first maker of \u200cRISC-V chip designs to integrate Nvidia...",
+      "url": "https://finance.yahoo.com/news/sifive-adopt-nvidia-technology-speedy-140146820.html",
+      "urlToImage": "https://s.yimg.com/os/en/reuters-finance.com/e2d92370ed71acddb757b204929e551d",
+      "publishedAt": "2026-01-15T14:01:46Z",
+      "content": "SAN FRANCISCO, Jan 15 Reuters) - SiFive, which makes blueprints for parts of complex chips, said on Thursday it will become the first maker of RISC-V chip designs to integrate Nvidia technology that \u2026 [+1269 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "Is Micron Technology Stock a 'Buy' or 'Sell' In 2026?",
+      "description": null,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_b4448b15-3bfd-41c0-97aa-232ceb1a67d3",
+      "urlToImage": null,
+      "publishedAt": "2026-01-02T15:00:58Z",
+      "content": "If you click 'Accept all', we and our partners, including 245 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use \u2026 [+714 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": "Brad Nitz,WSBTV.com News Staff",
+      "title": "Georgia using innovative technology, better equipment to avoid another \u2018Snowmaggedon\u2019",
+      "description": "Chief Meteorologist Brad Nitz looked into the changes made to try to prevent that nightmare from ever happening again.",
+      "url": "https://www.yahoo.com/news/articles/georgia-using-innovative-technology-better-224615656.html",
+      "urlToImage": "https://media.zenfs.com/en/wsb_cox_articles_232/c320a4dd42f907a16f46280e51fdfd44",
+      "publishedAt": "2026-01-05T22:46:15Z",
+      "content": "When snow and ice hit Georgia, were much better prepared now, compared to Snowmaggedon in 2014.\r\nSevere Weather Team 2 Chief Meteorologist Brad Nitz looked into the changes made to try to prevent tha\u2026 [+3965 chars]"
+    },
+    {
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "author": "Zeyi Yang",
+      "title": "Chinese EV Batteries Are Eating the World",
+      "description": "China\u2019s lithium batteries aren\u2019t always \u201cmade in China.\u201d Companies like BYD and CATL are building factories on nearly every continent.",
+      "url": "https://www.wired.com/story/chinese-ev-batteries/",
+      "urlToImage": "https://media.wired.com/photos/69695325859620b7f7bee222/191:100/w_1280,c_limit/EV-batteries-opener-3x4.jpg",
+      "publishedAt": "2026-01-20T11:00:00Z",
+      "content": "THE symbolism was clear last June when Emmanuel Macron, surrounded by factory workers, held up a sleek lithium battery in his right hand and a mining lamp in his left. He was in Douai, a northern Fre\u2026 [+5423 chars]"
+    },
+    {
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "author": "Maxwell Zeff",
+      "title": "Pro-AI Super PACs Are Already All In on the Midterms",
+      "description": "Silicon Valley\u2019s battle against AI regulation is already shaping the next US election cycle.",
+      "url": "https://www.wired.com/story/ai-super-pacs-trying-to-influence-midterms/",
+      "urlToImage": "https://media.wired.com/photos/692f741352fbb4b6e88b7f25/191:100/w_1280,c_limit/Pol_Midterms_GettyImages-1483069362.jpg",
+      "publishedAt": "2026-01-21T11:30:00Z",
+      "content": "Silicon Valley is already pouring tens of millions of dollars into the midterm elections taking place across the US in 2026, as the tech industrys war over AI regulation moves decisively into America\u2026 [+3876 chars]"
+    },
+    {
+      "source": {
+        "id": "wired",
+        "name": "Wired"
+      },
+      "author": "Julian Chokkattu",
+      "title": "Gear News of the Week: Apple\u2019s AI Wearable and a Phone That Can Boot Android, Linux, and Windows",
+      "description": "Plus: Asus exits the smartphone market, and Sony partners with TCL on TVs.",
+      "url": "https://www.wired.com/story/gear-news-of-the-week-apples-ai-wearable-and-a-phone-that-can-boot-android-linux-and-windows/",
+      "urlToImage": "https://media.wired.com/photos/6973e07957e4f3e5a01e8bfe/191:100/w_1280,c_limit/Gear%20News%20of%20the%20Week-%20Apple's%20AI%20Wearable,%20a%20Phone%20That%20Can%20Boot%20Android,%20Linux,%20and%20Windows.png",
+      "publishedAt": "2026-01-24T11:00:00Z",
+      "content": "The NexPhone is a rugged device powered by a Qualcomm QCM64490 chip with a reportedly long support road map (through 2036), plus 12 GB of RAM, 256 GB of storage, and a 6.58-inch, 120-Hz screen refres\u2026 [+2760 chars]"
+    },
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Polly Thompson",
+      "title": "4 key ways AI changed the Big Four in 2025",
+      "description": "The Big Four are client zero when it comes to AI. This how the new technology impacted hiring, talent, and their services in 2025.",
+      "url": "https://www.businessinsider.com/how-ai-changed-big-four-workflow-hiring-jobs-2025-12",
+      "urlToImage": "https://i.insider.com/694c0f5a832e0ef1ead6c92c?width=1024&format=jpeg",
+      "publishedAt": "2025-12-31T12:28:26Z",
+      "content": "Deloitte, KPMG, PwC, and EY make up the Big Four professional services firms.Emanuele Cremaschi//Getty Images, Craig T Fruchtman/Getty Images, Joan Cros/NurPhoto,, Joan Cros/NurPhoto via Getty Images\u2026 [+6988 chars]"
+    },
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Lloyd Lee",
+      "title": "This 'driverless car' startup is doing the one thing robotaxi companies don't want to be caught doing",
+      "description": "Vay is rental car service startup that is fully embracing remote-driving technology in order to deliver cars to users without a human inside.",
+      "url": "https://www.businessinsider.com/vay-startup-driverless-car-rental-service-remote-driving-2026-1",
+      "urlToImage": "https://i.insider.com/696996ab04eda4732f2f2ee8?width=1200&format=jpeg",
+      "publishedAt": "2026-01-19T13:45:01Z",
+      "content": "Vay's vehicle operation center has eight driving stations for remote drivers.Lloyd Lee/BI\r\n<ul><li>Vay calls itself a \"driverless car\" rental service that wants to be cheaper than hailing an Uber.</l\u2026 [+6741 chars]"
+    },
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Theron Mohamed",
+      "title": "Why Elon Musk says saving for retirement will be 'irrelevant' in the next 20 years",
+      "description": "Tesla and SpaceX CEO Elon Musk described a future where technology creates an abundance of resources so \"anyone can have whatever stuff they want.\"",
+      "url": "https://www.businessinsider.com/elon-musk-retirement-saving-abundance-ai-tech-tesla-spacex-billionaires-2026-1",
+      "urlToImage": "https://i.insider.com/695fa5c464858d02d217f8a1?width=1200&format=jpeg",
+      "publishedAt": "2026-01-09T10:29:10Z",
+      "content": "Elon Musk erupted at the EU all weekend, blasting Brussels over censorship and bureaucracy after X was hit with a major fine for \"fake\" blue checkmarks.AP Photo/Evan Vucci, File\r\n<ul><li>Elon Musk sa\u2026 [+2745 chars]"
+    },
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Lloyd Lee",
+      "title": "Ford is revving up its self-driving ambitions and making key tech in-house",
+      "description": "Ford announced plans to deploy eyes-off driving technology on public roads by 2028. The legacy automaker is making the tech in-house to get there.",
+      "url": "https://www.businessinsider.com/ford-autonomy-self-driving-cheaper-than-licensing-2026-1",
+      "urlToImage": "https://i.insider.com/695ef11764858d02d217f52b?width=1200&format=jpeg",
+      "publishedAt": "2026-01-08T02:21:36Z",
+      "content": "Doug Field, Ford's chief of EVs, is leading the charging behind the legacy automaker's push to develop self-driving capabilities in-house.Darron Cummings/AP\r\n<ul><li>Ford announced plans to deploy ey\u2026 [+3256 chars]"
+    },
+    {
+      "source": {
+        "id": "business-insider",
+        "name": "Business Insider"
+      },
+      "author": "Sarah E. Needleman",
+      "title": "I'm 57, and I took a $3,000 AI strategy course to ensure I don't get replaced by someone younger",
+      "description": "Sales executive Dave Baxter underwent 12 weeks of AI training after realizing a client knew more about the technology than he did.",
+      "url": "https://www.businessinsider.com/57-year-old-took-ai-course-to-upskill-2026-1",
+      "urlToImage": "https://i.insider.com/694c008404eda4732f2e15fd?width=1200&format=jpeg",
+      "publishedAt": "2026-01-01T10:55:01Z",
+      "content": "Dave Baxter took an AI course in his free time to better understand the technology after concluding that his career depended on it.Justin Obney\r\n<ul><li>Dave Baxter is a sales executive who recently \u2026 [+2541 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Mia Sato",
+      "title": "Hundreds of creatives warn against an AI slop future",
+      "description": "Around 800 artists, writers, actors, and musicians signed on to a new campaign against what they call \"theft at a grand scale\" by AI companies. The signatories of the campaign - called \"Stealing Isn't Innovation\" - include authors George Saunders and Jodi Pic\u2026",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/864951/human-artistry-campaign-ai-licensing-artists",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK467_AI_MUSIC_CVirginia_C.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "publishedAt": "2026-01-21T16:58:38Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nCate Blanchett, Cyndi Lauper, George Saunders, and other creatives say that AI companies are trying to change the law so they can keep stealing American artistry\u2026 [+3847 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Ash Parrish",
+      "title": "Baldur\u2019s Gate 3 studio says it won\u2019t use AI for concept art or writing",
+      "description": "Following some controversy, the developers at Baldur's Gate 3 creator Larian Studios have further clarified their use of generative AI. CEO Swen Vincke and other Larian developers held an AMA on Reddit where they answered users' questions about the team's nex\u2026",
+      "url": "https://www.theverge.com/games/859551/baldurs-gate-3-larian-studios-gen-ai-concept-art-reddit-ama",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25349853/shadowheart_baldurs_gate_3.jpg?quality=90&strip=all&crop=0%2C3.4613147178592%2C100%2C93.077370564282&w=1200",
+      "publishedAt": "2026-01-09T17:22:17Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nThe developer clarified its stance on the technology in a Reddit AMA.\r\nThe developer clarified its stance on the technology in a Reddit AMA.\r\nby\r\nAsh ParrishClos\u2026 [+3371 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Jess Weatherbed",
+      "title": "Sony\u2019s TV business is being taken over by TCL",
+      "description": "Sony has announced plans to spin off its TV hardware business, shifting it to a new joint venture with TCL. The two companies have signed a non-binding agreement for Sony's home entertainment business, with TCL set to hold a 51 percent stake in the new ventur\u2026",
+      "url": "https://www.theverge.com/news/864263/sony-tcl-tv-business-partnership-takeover-announcement",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/04/insitu_8II_65_anonymousbar_wm_oil-Large.jpg?quality=90&strip=all&crop=0%2C10.740652134574%2C100%2C78.518695730853&w=1200",
+      "publishedAt": "2026-01-20T10:21:49Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nThe two companies are planning to form a new joint venture that will carry the Sony and Bravia branding.\r\nThe two companies are planning to form a new joint vent\u2026 [+2861 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Hayden Field",
+      "title": "What Apple and Google\u2019s Gemini deal means for both companies",
+      "description": "For years, Apple and Google have had a will-they-won't-they type of relationship, as far as which AI company Apple would pick to underpin its Siri virtual assistant and give it new AI-fueled personalization and agentic capabilities. Apple has spent the last y\u2026",
+      "url": "https://www.theverge.com/ai-artificial-intelligence/860989/apple-google-gemini-siri-ai-deal-what-it-means",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/268247_What_Apple_and_Googles_Gemini_deal_means_for_both_companies_CVirginia7.gif?quality=90&strip=all&crop=0,10.732984293194,100,78.534031413613",
+      "publishedAt": "2026-01-13T14:33:06Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nWhat Apple and Googles Gemini deal means for both companies\r\nTheyre putting up a united front against AI newcomers.\r\nby\r\nHayden FieldClose\r\nHayden Field\r\nPosts f\u2026 [+10285 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gizmodo.com"
+      },
+      "author": "James Whitbrook",
+      "title": "Games Workshop Rejects the Abominable Intelligence",
+      "description": "The makers of 'Warhammer' declare heresy on generative AI, banning its use in the company's design process.",
+      "url": "https://gizmodo.com/games-workshop-ai-ban-warhammer-40k-2000709643",
+      "urlToImage": "https://gizmodo.com/app/uploads/2026/01/warhammer-40k-adeptus-mechanicus-1200x675.jpg",
+      "publishedAt": "2026-01-13T16:00:41Z",
+      "content": "As generative AI use continues to enmesh itself deeper and deeper into the entertainment industry, one titan is putting a power-armored foot down and saying no.\r\nDuring the release of its half-year s\u2026 [+2672 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gizmodo.com"
+      },
+      "author": "James Pero",
+      "title": "Smart Glasses With \u2018Pet Translation\u2019 Smell Like Total BS",
+      "description": "There's vaporware, and then there's this.",
+      "url": "https://gizmodo.com/smart-glasses-with-pet-translation-smell-like-total-bs-2000706899",
+      "urlToImage": "https://gizmodo.com/app/uploads/2026/01/pet-glasses-1200x675.jpg",
+      "publishedAt": "2026-01-07T19:10:21Z",
+      "content": "If you\u2019ve ever had a pet, you\u2019ve probably had a moment where you looked at them and thought, \u201cI wonder what\u2019s going on in that stupid, furry, little, adorable brain of theirs.\u201d Well, good news: you c\u2026 [+2627 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gizmodo.com"
+      },
+      "author": "Tom Hawking",
+      "title": "Take a Look at How Nintendo\u2019s Virtual Boy Displays Worked at 1,750,000 FPS",
+      "description": "Have you ever seen a display with a horizontal resolution of one pixel? Neither have we.",
+      "url": "https://gizmodo.com/take-a-look-at-how-nintendos-virtual-boy-displays-worked-at-1750000-fps-2000712563",
+      "urlToImage": "https://gizmodo.com/app/uploads/2020/06/grqiaucmdclrqd3yuyy7.jpg",
+      "publishedAt": "2026-01-22T12:30:50Z",
+      "content": "The tech industrys VR is really going to happen push comes around roughly once a decade. And while this generations devicesthe Meta Quest, Apple Vision Pro, etcare certainly the most technologically \u2026 [+2896 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Darioamodei.com"
+      },
+      "author": null,
+      "title": "The Adolescence of Technology",
+      "description": "Confronting and Overcoming the Risks of Powerful AI",
+      "url": "https://www.darioamodei.com/essay/the-adolescence-of-technology",
+      "urlToImage": "https://cdn.prod.website-files.com/67ecbba31246a69e485fdd4b/69777ff27e0e8e04dc416214_og_the-adolescence-of-technology.jpg",
+      "publishedAt": "2026-01-26T17:07:24Z",
+      "content": "There is a scene in the movie version of Carl Sagans book Contact where the main character, an astronomer who has detected the first radio signal from an alien civilization, is being considered for t\u2026 [+115927 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Gizmodo.com"
+      },
+      "author": "Jesse Coburn, ProPublica",
+      "title": "Government by AI? Trump Admin Plans to Write Regulations Using Artificial Intelligence",
+      "description": "Cutting out the middle man?",
+      "url": "https://gizmodo.com/government-by-ai-trump-admin-plans-to-write-regulations-using-artificial-intelligence-2000713978",
+      "urlToImage": "https://gizmodo.com/app/uploads/2026/01/Trump-AI-write-transportation-laws-1200x675.jpg",
+      "publishedAt": "2026-01-26T15:35:21Z",
+      "content": "This story was originally published by ProPublica.\r\nThe Trump administration is planning to use artificial intelligence to write federal transportation regulations, according to U.S. Department of Tr\u2026 [+9921 chars]"
+    },
+    {
+      "source": {
+        "id": "the-verge",
+        "name": "The Verge"
+      },
+      "author": "Andrew J. Hawkins",
+      "title": "Mercedes temporarily scraps its Level 3 \u2018eyes-off\u2019 driving feature",
+      "description": "Mercedes-Benz is pausing the roll-out of Drive Pilot, an \"eyes off\" conditionally automated driving feature that was available in Europe and the US. As first reported by German publication Handelsblatt, the revised S-Class will not have the Level 3 system whe\u2026",
+      "url": "https://www.theverge.com/transportation/860935/mercedes-drive-pilot-level-3-scrapped",
+      "urlToImage": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24390334/22C0157_016.jpg?quality=90&strip=all&crop=0%2C10.732984293194%2C100%2C78.534031413613&w=1200",
+      "publishedAt": "2026-01-13T17:31:14Z",
+      "content": "<ul><li></li><li></li><li></li></ul>\r\nThe automaker is instead forging ahead with its new point-to-point Level 2 system that rivals Teslas Full Self-Driving.\r\nThe automaker is instead forging ahead w\u2026 [+5852 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "BBC News"
+      },
+      "author": null,
+      "title": "Spat deepens between Elon Musk and Ryanair's O'Leary",
+      "description": "Musk and Ryanair boss Michael O'Leary have called each other \"idiots\" in recent days",
+      "url": "https://www.bbc.com/news/articles/ckgyzl4gd1do",
+      "urlToImage": "https://ichef.bbci.co.uk/news/1024/branded_news/88c5/live/d9a1a910-f637-11f0-a7bd-a712d1b3c2cf.jpg",
+      "publishedAt": "2026-01-20T22:08:15Z",
+      "content": "Elon Musk has suggested he could buy Ryanair and called for its chief executive to be fired amid a deepening spat between the pair. \r\nThe budget airline on Tuesday branded the Tesla chief executive a\u2026 [+2269 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "InsideEVs "
+      },
+      "author": "contact@insideevs.com (Suvrat Kothari)",
+      "title": "This Is The First EV With Solid-State Batteries You'll Be Able To Buy In America",
+      "description": "The long-promised \u201choly grail\u201d battery technology with blistering charging speeds and ample range hits American roads this year.",
+      "url": "https://insideevs.com/news/783463/first-solid-state-ev-sold-in-the-us/",
+      "urlToImage": "https://s.yimg.com/ny/api/res/1.2/uMaJC0046IHhHpqsW88ukA--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzU-/https://media.zenfs.com/en/insideevs_articles_320/4614ed9cb5468e41fa9738ce25d626bd",
+      "publishedAt": "2026-01-05T19:00:22Z",
+      "content": "The long-promised holy grail battery technology with blistering charging speeds and ample range hits American roads this year.\r\n<ul><li>The world's first all-solid-state battery on a production motor\u2026 [+4696 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Popular Mechanics"
+      },
+      "author": "Darren Orf",
+      "title": "Gears Have Powered Technology for Millenia. Scientists Just Made a Game-Changing Improvement.",
+      "description": "A new study reimagines the 3,000-year-old technology using fluids, avoiding the most annoying limitations of teeth-driven gearing.",
+      "url": "https://www.popularmechanics.com/science/a70012559/teeth-tech/",
+      "urlToImage": "https://s.yimg.com/ny/api/res/1.2/.GOiuc6814EaTDqwC5NVtw--/YXBwaWQ9aGlnaGxhbmRlcjt3PTEyMDA7aD02NzU-/https://media.zenfs.com/en/popular_mechanics_642/b781d723a50af8487a4d4fa646882394",
+      "publishedAt": "2026-01-16T19:00:00Z",
+      "content": "Heres what youll learn when you read this story:\r\n<ul><li>The introduction of toothed gears in antiquity unlocked a whole world of technology, but a new study suggests that theres room for improvemen\u2026 [+3751 chars]"
+    },
+    {
+      "source": {
+        "id": "fox-news",
+        "name": "Fox News"
+      },
+      "author": null,
+      "title": "2025 Most Memorable Technology Moments: December 31, 2025",
+      "description": "Choose between OpenAI releasing Sora text-to-video model, the AI race heating up, or Waymo driverless cars launching in cities across the country",
+      "url": "https://www.foxnews.com/tech/2025-most-memorable-technology-moments-december-31-2025",
+      "urlToImage": "https://static.foxnews.com/foxnews.com/content/uploads/2025/12/most-memorable-moments-2025-techniology.gif",
+      "publishedAt": "2025-12-31T12:52:39Z",
+      "content": "Choose your Most Memorable Technology Moment of 2025.\u00a0\r\nChoose between OpenAI releasing Sora text-to-video model, the AI race heating up, or Waymo driverless cars launching in cities across the count\u2026 [+218 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "ChatGPT Thinks Marvell Technology Stock Will Close At This Price In The Next 60 Days",
+      "description": null,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_37c26141-3ebe-4ad6-94c8-e67707b89971",
+      "urlToImage": null,
+      "publishedAt": "2026-01-07T15:01:19Z",
+      "content": "If you click 'Accept all', we and our partners, including 245 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use \u2026 [+714 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "China is closing in on US technology lead despite constraints, AI researchers say",
+      "description": null,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_63ac7467-a91a-47fc-976d-9045b953329f",
+      "urlToImage": null,
+      "publishedAt": "2026-01-10T15:43:28Z",
+      "content": "If you click 'Accept all', we and our partners, including 245 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use \u2026 [+714 chars]"
+    },
+    {
+      "source": {
+        "id": null,
+        "name": "Yahoo Entertainment"
+      },
+      "author": null,
+      "title": "China is closing in on US technology lead despite constraints, AI researchers say",
+      "description": null,
+      "url": "https://consent.yahoo.com/v2/collectConsent?sessionId=1_cc-session_4691ec36-39ba-4f90-934b-75329c9e43f8",
+      "urlToImage": null,
+      "publishedAt": "2026-01-10T15:43:28Z",
+      "content": "If you click 'Accept all', we and our partners, including 245 who are part of the IAB Transparency &amp; Consent Framework, will also store and/or access information on a device (in other words, use \u2026 [+714 chars]"
+    }
+  ]
+}

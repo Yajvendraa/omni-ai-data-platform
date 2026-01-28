@@ -1,0 +1,10 @@
+pandas
+numpy
+requests
+mysql-connector-python
+scikit-learn
+streamlit
+openai
+matplotlib
+tqdm
+python-dotenv
